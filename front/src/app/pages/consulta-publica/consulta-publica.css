@@ -1,0 +1,242 @@
+.search-button {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.search-button:hover {
+  color: var(--blue);
+}
+
+.search-button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.consulta-publica .search {
+  width: 100%;
+  max-width: 635px;
+  margin-top: 16px;
+}
+
+.consulta-publica .field {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .consulta-publica .search {
+    max-width: 100%;
+  }
+}
+
+.search-filters {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.consulta-publica .search-filters .search {
+  flex: 1;
+  min-width: 0;
+  max-width: none;
+  margin-top: 0;
+}
+
+.filter-button {
+  padding: 14px 22px;
+  border: 1px solid #1557b7;
+  border-radius: 999px;
+  background: transparent;
+  color: #1557b7;
+  white-space: nowrap;
+  font: inherit;
+}
+
+.filter-button:disabled {
+  opacity: 1;
+  color: #052749;
+  border-color: #1557b7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .search-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.category-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.category-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border: 1px solid #d5deeb;
+  border-radius: 999px;
+  background: transparent;
+  color: #052749;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.category-chip.active {
+  background: #1557b7;
+  border-color: #1557b7;
+  color: white;
+}
+
+.filter-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.consulta-publica {
+  padding-top: 40px;
+}
+
+.page-head {
+  margin-bottom: 32px;
+}
+
+/* Resultados da consulta pública */
+
+.resultados-titulo {
+  margin: 32px 0 20px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.empresas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.empresa-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.empresa-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.empresa-imagem {
+  height: 180px;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empresa-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.empresa-imagem span {
+  font-size: 3rem;
+}
+
+.empresa-conteudo {
+  padding: 20px;
+}
+
+.empresa-conteudo h3 {
+  margin: 0 0 12px;
+  font-size: 1.15rem;
+  color: #1e293b;
+}
+
+.empresa-areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.empresa-area {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #eaf0ff;
+  color: #3154a5;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.empresa-endereco {
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.empresa-imagem span {
+  font-size: 3rem;
+  opacity: 0.3;
+  filter: grayscale(1);
+}
+
+.empresa-imagem {
+  position: relative;
+  isolation: isolate;
+}
+
+.empresa-imagem img.empresa-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: auto;
+  height: 64px;
+  max-width: 80px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
+}
+
+.empresa-selo {
+  margin: 0;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.empresa-selo--vazio {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.filter {
+  position: relative;
+  flex: none;
+}
+
+.filter-button:not(:disabled) {
+  cursor: pointer;
+}
+
+.filter-button:not(:disabled):hover {
+  background: #eaf0ff;
+}

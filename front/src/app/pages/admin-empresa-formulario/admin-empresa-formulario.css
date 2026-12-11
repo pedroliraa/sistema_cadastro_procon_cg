@@ -1,0 +1,119 @@
+.empresa-formulario {
+  max-width: 760px;
+  margin: 48px auto;
+  padding: 32px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(27, 45, 80, 0.06);
+}
+
+.empresa-formulario h1 {
+  margin: 0 0 28px;
+  color: var(--navy);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 24px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.campo--largo,
+.acoes {
+  grid-column: 1 / -1;
+}
+
+label {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input:not([type='file']),
+select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--navy);
+  font: inherit;
+}
+
+input[type='file'] {
+  padding: 10px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+  background: var(--bg);
+  font: inherit;
+}
+
+select[multiple] {
+  min-height: 112px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid var(--periwinkle);
+  outline-offset: 1px;
+}
+
+.campo--erro input,
+.campo--erro select {
+  border-color: #dc2626;
+}
+
+.erro-campo {
+  color: var(--danger);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ajuda {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.foto-preview {
+  width: 160px;
+  height: 160px;
+  margin-top: 8px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.acoes .botao {
+  width: 100%;
+  padding: 14px 24px;
+  border-radius: 12px;
+}
+
+.empresa-formulario .mensagem {
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .empresa-formulario {
+    margin: 24px 16px;
+    padding: 24px 16px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .empresa-formulario h1 {
+    font-size: 24px;
+  }
+}
